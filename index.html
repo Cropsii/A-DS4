@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Хэш-таблица</title>
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="main.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Хэш-таблица</h1>
+
+      <div class="input-block">
+        <div class="input-group">
+          <input type="text" id="keyInput" placeholder="Ключ (A123BC)" />
+          <input type="text" id="valueInput" placeholder="Значение" />
+        </div>
+        <div class="button-group">
+          <button id="insertBtn" class="btn-primary">Добавить</button>
+          <button id="searchBtn" class="btn-secondary">Поиск</button>
+          <button id="removeBtn" class="btn-danger">Удалить</button>
+          <button id="generateBtn" class="btn-info">Генератор 500</button>
+          <button id="exportBtn" class="btn-success">Экспорт</button>
+        </div>
+      </div>
+
+      <div class="stats">
+        Заполненность: <span id="fillPercentage">0%</span> (<span id="fillCount"
+          >0</span
+        >/<span id="totalSize">2500</span>)
+      </div>
+
+      <h2>Данные</h2>
+      <div class="table-container">
+        <table id="hashTableDisplay">
+          <thead>
+            <tr>
+              <th>Индекс</th>
+              <th>Ключ</th>
+              <th>Значение</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <div id="pagination" style="margin: 10px 0"></div>
+    </div>
+  </body>
+</html>
